@@ -1,0 +1,59 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-image: url('./jeremy-goodman-SQQoL_UoGOg-unsplash.jpg');
+    height: 100vh;
+}
+
+h1 {
+    margin: 10px;
+}
+
+.content {
+    width: 100%;
+}
+
+#weather-container {
+    background-color: grey;
+    width: 300px;
+    border-radius: 10px;
+    text-align: center;
+    padding: 20px;
+
+}
+
+#city-input {
+    width: 100%;
+    height: 30px;
+    border: 1px solid lightcyan;
+    border-radius: 5px;
+}
+
+#search-button {
+    border: none;
+    background-color: lightskyblue;
+    color: white;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    width: 100%;
+    height: 30px;
+    border-radius: 5px;
+
+}
+
+p {
+    margin: 10px;
+}
+
+.reslut {
+    width: 97%;
+    background-color: #eee;
+    padding: 5px;
+    border-radius: 5px;
+}
